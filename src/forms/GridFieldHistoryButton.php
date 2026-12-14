@@ -2,11 +2,10 @@
 
 namespace gorriecoe\DataObjectHistory\Forms;
 
+use SilverStripe\Model\ArrayData;
 use SilverStripe\Control\Controller;
-use SilverStripe\View\ArrayData;
 use SilverStripe\View\SSViewer;
 use SilverStripe\Forms\GridField\GridFieldViewButton;
-use SilverStripe\ORM\DataObject;
 
 /**
  * DataObjectHistory

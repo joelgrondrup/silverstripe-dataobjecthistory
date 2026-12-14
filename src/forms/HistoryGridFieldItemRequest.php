@@ -1,18 +1,15 @@
 <?php
 namespace gorriecoe\DataObjectHistory\Forms;
 
+use SilverStripe\Model\ArrayData;
+use SilverStripe\Core\Validation\ValidationResult;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\HiddenField;
 use SilverStripe\Forms\ReadonlyField;
 use SilverStripe\Forms\FormAction;
-use SilverStripe\Forms\GridField\GridField;
-use SilverStripe\Forms\GridField\GridFieldConfig;
-use SilverStripe\Forms\GridField\GridFieldPaginator;
-use SilverStripe\ORM\ValidationResult;
 use SilverStripe\ORM\FieldType\DBField;
 use SilverStripe\Versioned\VersionedGridFieldItemRequest;
 use SilverStripe\Versioned\Versioned;
-use SilverStripe\View\ArrayData;
 
 /**
  * DataObjectHistory
@@ -141,8 +138,8 @@ class HistoryGridFieldItemRequest extends VersionedGridFieldItemRequest
     public function getFormActions()
     {
         $record = $this->getRecord();
-        if (!$record || !$record->has_extension(Versioned::class)) {
-            return $actions;
+        if (!$record || !$record->hasExtension(Versioned::class)) {
+            return parent::getFormActions();
         }
 
         $this->beforeExtending('updateFormActions', function (FieldList $actions) use ($record) {

@@ -1,25 +1,25 @@
 {
-  "name": "joelgrondrup/silverstripe-dataobjecthistory",
-  "description": "Adds a history tab to dataobjects",
-  "type": "silverstripe-vendormodule",
-  "license": "BSD-3-Clause",
-  "authors": [
-    {
-      "name": "Gorrie Coe",
-      "email": "gorriecoe@gmail.com"
+    "name": "joelgrondrup/silverstripe-dataobjecthistory",
+    "description": "Adds a history tab to dataobjects",
+    "type": "silverstripe-vendormodule",
+    "license": "BSD-3-Clause",
+    "authors": [
+        {
+            "name": "Gorrie Coe",
+            "email": "gorriecoe@gmail.com"
+        }
+    ],
+    "keywords": [
+        "silverstripe",
+        "modular",
+        "history"
+    ],
+    "homepage": "http://github.com/gorriecoe/silverstripe-dataobjecthistory",
+    "require": {
+        "silverstripe/cms": "^6.0",
+        "symbiote/silverstripe-gridfieldextensions": "^5.0"
+    },
+    "extra": {
+        "installer-name": "dataobjecthistory"
     }
-  ],
-  "keywords": [
-    "silverstripe",
-    "modular",
-    "history"
-  ],
-  "homepage": "http://github.com/gorriecoe/silverstripe-dataobjecthistory",
-  "require": {
-    "silverstripe/cms": "^5.0",
-    "symbiote/silverstripe-gridfieldextensions": "^4.0"
-  },
-  "extra": {
-    "installer-name": "dataobjecthistory"
-  }
 }

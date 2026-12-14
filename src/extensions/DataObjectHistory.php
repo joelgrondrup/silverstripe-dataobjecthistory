@@ -2,7 +2,7 @@
 
 namespace gorriecoe\DataObjectHistory\Extensions;
 
-use SilverStripe\ORM\DataExtension;
+use SilverStripe\Core\Extension;
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Forms\GridField\GridField;
 use SilverStripe\Forms\GridField\GridFieldConfig_RecordViewer;
@@ -24,7 +24,7 @@ use gorriecoe\DataObjectHistory\Forms\HistoryGridFieldItemRequest;
  *
  * @package silverstripe-dataobjecthistory
  */
-class DataObjectHistory extends DataExtension
+class DataObjectHistory extends Extension
 {
     /**
      * Update Fields
@@ -36,7 +36,7 @@ class DataObjectHistory extends DataExtension
         if ($owner->HistoryFields) {
             $fields->addFieldsToTab(
                 'Root.History',
-                $owner->HistoryFields
+                $owner->HistoryFields->toArray()
             );
         }
         return $fields;
